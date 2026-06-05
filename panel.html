@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>MR NOBODY</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+
+<body>
+
+  <div class="shell">
+    <div class="bg-grid"></div>
+    <div class="bg-glow"></div>
+
+    <div class="hdr">
+      <div class="logo">
+        <div class="avatar-wrap">
+          <img src="Mr Nobody.jpeg" alt="Mr Nobody" class="avatar-img">
+          <div class="avatar-ring"></div>
+        </div>
+        <div class="logo-txt">
+          <div class="t1">ALI MR NOBODY</div>
+          <div class="t2" id="planLabel">HeyGen Unlimited</div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:7px;">
+        <div class="pro-badge hidden" id="proBadge">⚡ PRO</div>
+        <div class="conn err" id="connPill">
+          <div class="conn-dot"></div>
+          <span id="connLabel">Connecting</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="body" id="appBody">
+
+      <!-- Phase: input -->
+      <div class="phase active" id="ph-input">
+        <div class="usage-bar" id="usageBar" style="display:none;">
+          <div class="usage-left">
+            <span class="usage-label">Today's Videos</span>
+            <span class="usage-dots" id="usageDots">
+              <span class="udot empty"></span>
+              <span class="udot empty"></span>
+            </span>
+          </div>
+          <span class="usage-count" id="usageCount">0 / 2 used</span>
+        </div>
+        <div class="input-label">Video Script Input <span class="word-limit-badge" id="wordLimitBadge"
+            style="display:none;">Max 300 words · ~2 min</span></div>
+        <textarea id="scriptInput"
+          placeholder="Type or paste your voice script here…&#10;&#10;Ali Mr Nobody's automation engine will instantly inject, preview, and generate your HeyGen video."></textarea>
+        <div class="stats-row">
+          <span class="stats-chip" id="wordChip">
+            <span class="chip-dot"></span><b id="sw">0</b><span id="wordLimit" style="display:none;"> / 300</span> words
+          </span>
+          <span class="stats-chip">
+            <span class="chip-dot"></span><b id="st">~0s</b> est.
+          </span>
+        </div>
+        <button class="btn-go" id="goBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="5 3 19 12 5 21 5 3" />
+          </svg>
+          Start
+        </button>
+        <div class="key-activate-bar" id="keyActivateBar" style="display:none;">
+          <div class="kab-left">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4" />
+            </svg>
+            Upgrade to Pro
+          </div>
+          <button class="btn-enter-key" id="enterKeyBtn">Get unlimited →</button>
+        </div>
+        <a class="wa-card" href="https://whatsapp.com/channel/0029VbAro4f90x2mKW2ClN06" target="_blank">
+          <div class="wa-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+          </div>
+          <div class="wa-text">
+            <div class="wa-title">Join Ali Mr Nobody</div>
+            <div class="wa-sub">Follow on WhatsApp Channel →</div>
+          </div>
+          <div class="wa-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </div>
+        </a>
+        <a class="wa-card tg-card" href="https://whatsapp.com/channel/0029VbCfbuVA2pLKXA2vmb1l" target="_blank">
+          <div class="wa-icon tg-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+          </div>
+          <div class="wa-text">
+            <div class="wa-title">Join Free Courses Zone</div>
+            <div class="wa-sub tg-sub">Follow on WhatsApp Channel →</div>
+          </div>
+          <div class="wa-arrow tg-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </div>
+        </a>
+        <a class="wa-card white-card" href="https://t.me/freepremiumtool" target="_blank">
+          <div class="wa-icon white-icon">
+            <img src="Telegram_logo.svg.webp" alt="Telegram" class="tg-logo-img">
+          </div>
+          <div class="wa-text">
+            <div class="wa-title">Join Free Premium Tool</div>
+            <div class="wa-sub white-sub">Follow on Telegram Channel →</div>
+          </div>
+          <div class="wa-arrow white-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </div>
+        </a>
+      </div>
+
+      <!-- Phase: Pro upgrade / key entry -->
+      <div class="phase" id="ph-key">
+        <div class="key-card">
+          <div class="key-card-icon">⚡</div>
+          <div class="key-card-title">Get Pro Access</div>
+
+          <!-- Device Code -->
+          <div class="device-code-box">
+            <div class="dcb-label">Your Device Code — share with Mustafa</div>
+            <div class="dcb-code" id="deviceCode">——————</div>
+            <button class="dcb-copy" id="copyDevCode">Copy Code</button>
+          </div>
+
+          <!-- Request form state -->
+          <div id="reqFormState">
+            <div class="req-section-label">Send a request — Mustafa will approve &amp; unlock you:</div>
+            <input type="text" id="reqNameInput" class="req-name-input" placeholder="Your name (e.g. Ahmed)"
+              maxlength="40" autocomplete="off">
+            <button class="btn-send-req" id="sendReqBtn">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+              Request Pro Access
+            </button>
+            <div class="key-msg hidden" id="reqMsg"></div>
+          </div>
+
+          <!-- Pending state -->
+          <div id="reqPendingState" class="hidden">
+            <div class="pending-box">
+              <div class="pending-dots"><span></span><span></span><span></span></div>
+              <div class="pending-title">Request Sent!</div>
+              <div class="pending-sub">Waiting for Mustafa's approval.<br>This page will auto-activate when approved.
+              </div>
+              <div class="pending-meta" id="pendingMeta">Checking status…</div>
+              <button class="btn-check-now" id="checkNowBtn">↻ Check Now</button>
+              <button class="btn-cancel-req" id="cancelReqBtn">Cancel request</button>
+            </div>
+          </div>
+
+          <div class="key-or-divider">— or enter key manually —</div>
+
+          <!-- Manual key entry -->
+          <input type="text" id="proKeyInput" class="key-field" placeholder="MT-XXXXXX-XXXXXX-XXXXXX" maxlength="23"
+            autocomplete="off" spellcheck="false">
+          <button class="btn-activate" id="activateBtn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+            </svg>
+            Activate Key
+          </button>
+          <div class="key-msg hidden" id="keyMsg"></div>
+          <div class="key-divider"></div>
+          <a class="btn-get-key" href="https://whatsapp.com/channel/0029VbAro4f90x2mKW2ClN06" target="_blank">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </svg>
+            Contact Ali Mr Nobody on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Phase: working -->
+      <div class="phase" id="ph-work">
+        <div class="ai-loader-wrap">
+          <div class="gyro-ring ring-outer"></div>
+          <div class="gyro-ring ring-middle"></div>
+          <div class="gyro-ring ring-inner"></div>
+          <div class="loader-core">
+            <div class="core-pulsar"></div>
+            <div class="core-dot"></div>
+          </div>
+        </div>
+        <div class="working-title" id="workTitle">Initializing…</div>
+        <div class="prog-wrap">
+          <div class="prog-header"><span class="prog-label-txt">Progress</span><span id="progPct">0%</span></div>
+          <div class="prog-rail">
+            <div class="prog-fill" id="progFill"></div>
+            <div class="prog-scan"></div>
+          </div>
+        </div>
+        <div class="step-log" id="stepLog"></div>
+      </div>
+
+      <!-- Phase: limit reached -->
+      <div class="phase" id="ph-limit">
+        <div class="limit-card">
+          <div class="limit-icon">🔒</div>
+          <div class="limit-title">Daily Limit Reached</div>
+          <div class="limit-sub">You've used all <b>2 free videos</b> for today.<br>Resets at midnight.</div>
+          <div class="limit-reset-info">Resets in <span id="limitCountdown">calculating…</span></div>
+          <div class="limit-divider"></div>
+          <div class="limit-pro-label">Want unlimited? Get Pro:</div>
+          <button class="btn-upgrade" id="enterKeyFromLimit">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round" width="16" height="16">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+            </svg>
+            Upgrade to Pro
+          </button>
+          <a class="btn-get-key-sm" href="https://whatsapp.com/channel/0029VbAro4f90x2mKW2ClN06" target="_blank">Contact
+            Ali Mr Nobody on WhatsApp →</a>
+        </div>
+      </div>
+
+      <!-- Phase: done -->
+      <div class="phase" id="ph-done">
+        <div class="done-card" id="doneCard">
+          <div class="done-badge">✦ COMPLETE</div>
+          <div class="done-title" id="doneTitle">Video Is Ready</div>
+          <div id="videoWrap" style="display:none">
+            <video id="videoPreview" autoplay muted loop controls playsinline></video>
+            <div class="video-filename" id="videoFilename"></div>
+          </div>
+          <div id="dlWrap" style="display:none">
+            <button class="btn-dl" id="dlBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Download Video
+            </button>
+          </div>
+          <button class="btn-clear-history" id="clearHistoryBtn" style="display:none">Clear saved video</button>
+        </div>
+        <div class="err-card hidden" id="errCard"></div>
+      </div>
+
+    </div>
+
+    <div class="ftr">
+      <span class="ftr-left" id="ftrLabel">⬡ ALI MR NOBODY · Unlimited Plan</span>
+      <button class="btn-back" id="backBtn" style="display:none">← Back</button>
+    </div>
+  </div>
+
+  <div id="toastWrap"></div>
+  <script src="panel.js"></script>
+</body>
+
+</html>

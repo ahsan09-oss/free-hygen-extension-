@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "ALI MR NOBODY",
+  "version": "1.1",
+  "description": "ALI MR NOBODY — Instantly inject script, render, and download videos automatically",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "scripting",
+    "storage",
+    "downloads",
+    "webRequest",
+    "sidePanel"
+  ],
+  "host_permissions": [
+    "https://app.heygen.com/*",
+    "https://*.amazonaws.com/*",
+    "https://*.heygen.ai/*",
+    "https://*.cloudfront.net/*",
+    "https://aauytwqmqdktvhhxxcub.supabase.co/*"
+  ],
+  "action": {
+    "default_title": "MR NOBODY",
+    "default_icon": "Mr Nobody.jpeg"
+  },
+  "icons": {
+    "16": "Mr Nobody.jpeg",
+    "48": "Mr Nobody.jpeg",
+    "128": "Mr Nobody.jpeg"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://app.heygen.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
